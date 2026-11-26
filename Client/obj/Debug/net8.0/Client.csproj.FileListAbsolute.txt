@@ -1,0 +1,14 @@
+G:\Socket_Programming_Assignment\SocketAssignment\Client\bin\Debug\net8.0\Client.exe
+G:\Socket_Programming_Assignment\SocketAssignment\Client\bin\Debug\net8.0\Client.deps.json
+G:\Socket_Programming_Assignment\SocketAssignment\Client\bin\Debug\net8.0\Client.runtimeconfig.json
+G:\Socket_Programming_Assignment\SocketAssignment\Client\bin\Debug\net8.0\Client.dll
+G:\Socket_Programming_Assignment\SocketAssignment\Client\bin\Debug\net8.0\Client.pdb
+G:\Socket_Programming_Assignment\SocketAssignment\Client\obj\Debug\net8.0\Client.GeneratedMSBuildEditorConfig.editorconfig
+G:\Socket_Programming_Assignment\SocketAssignment\Client\obj\Debug\net8.0\Client.AssemblyInfoInputs.cache
+G:\Socket_Programming_Assignment\SocketAssignment\Client\obj\Debug\net8.0\Client.AssemblyInfo.cs
+G:\Socket_Programming_Assignment\SocketAssignment\Client\obj\Debug\net8.0\Client.csproj.CoreCompileInputs.cache
+G:\Socket_Programming_Assignment\SocketAssignment\Client\obj\Debug\net8.0\Client.dll
+G:\Socket_Programming_Assignment\SocketAssignment\Client\obj\Debug\net8.0\refint\Client.dll
+G:\Socket_Programming_Assignment\SocketAssignment\Client\obj\Debug\net8.0\Client.pdb
+G:\Socket_Programming_Assignment\SocketAssignment\Client\obj\Debug\net8.0\Client.genruntimeconfig.cache
+G:\Socket_Programming_Assignment\SocketAssignment\Client\obj\Debug\net8.0\ref\Client.dll
